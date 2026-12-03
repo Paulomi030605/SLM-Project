@@ -143,15 +143,24 @@ OCR is optional. Install Tesseract and the required language data on the same ma
 
 ## Sample questions
 
-The current local workspace includes DAP 2020 as a demonstration reference. After processing it, try:
+For a shareable demo, upload `samples/Synthetic_Procurement_Demo.pdf`. It contains fictional examples and is not an official policy document. Try:
 
-1. What is the aim of the Defence Acquisition Procedure?
-2. What does AoN mean in the acquisition process?
-3. What are Services Qualitative Requirements (SQRs)?
-4. What does Transfer of Technology (ToT) refer to in procurement?
-5. How does the procedure describe declaration of the L1 vendor?
+1. What does AoN mean in this fictional example?
+2. How many suppliers returned the questionnaire?
+3. What is the mock response deadline?
+4. Which supplier won the tender?
+5. What does ToT mean in the synthetic equipment note?
 
-Try an unrelated question, such as “What is the capital of France?”, to see the not-found response when the documents do not contain relevant information.
+The sample does not name a winner, so the fourth question should produce the not-found response. For local reference-only testing, DAP 2020 may be used if available in `data/raw/`; its reuse permission remains unverified, so it is not included in this repository.
+
+## Submission deliverables
+
+- [Project report PDF and source](deliverables/Project_Report.pdf) and [Markdown source](deliverables/Project_Report.md).
+- [Model card PDF and source](deliverables/Model_Card.pdf) and [Markdown source](deliverables/Model_Card.md).
+- [100-item synthetic test set (JSONL)](deliverables/100_item_test_set.jsonl), [CSV](deliverables/100_item_test_set.csv), and [protocol](deliverables/100_item_test_set_README.md).
+- [Demo recording script](deliverables/Demo_Recording_Script.md).
+
+The test set has not yet been scored. No project-trained model or screen recording is included; the demo uses the existing, unmodified local Qwen model.
 
 ## Screenshots
 

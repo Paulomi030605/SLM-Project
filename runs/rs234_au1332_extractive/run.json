@@ -1,0 +1,12 @@
+﻿{
+    "created_utc":  "2026-12-03T06:52:43.816536+00:00",
+    "method":  "deterministic extractive table rendering; no language model",
+    "source_id":  "RS234-AU1332-CSV",
+    "split":  "development",
+    "input_file":  "Rajya_Sabha_Session_234_AU1332_1.csv",
+    "input_sha256":  "d281b0748d24512c4bfc8b833120136ce29f414c956caa43a123cdcdfa12bb16",
+    "numbered_rows":  6,
+    "output_file":  "summary.txt",
+    "review_status":  "Single manual row-by-row check complete; output cells match source CSV; no claim-level metric computed",
+    "quality_metric":  null
+}

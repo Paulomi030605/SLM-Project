@@ -1,0 +1,23 @@
+(1) Count the number of rows:
+   - Row 1: 1
+   - Row 2: 2
+   - Row 3: 3
+   - Total: 6
+
+(2) List the amount column values for each numbered row, including NA:
+   - Row 1: Rs. 37.82 Crore
+   - Row 2: NA
+   - Row 3: NA
+   - Row 4: Rs. 40 Crore
+   - Row 5: Rs. 6 Crore
+   - Row 6: Rs. 12.28 Crore
+
+(3) Summarize the proposed investment cells without changing their meaning:
+   - Proposed foreign investment by M/s. Hats Off Helicopters Training (P) Ltd.
+     - Amount: Rs. 37.82 Crore
+   - Proposed foreign investment by M/s. Ideaforge Technology (P) Ltd.
+     - Amount: NA
+   - Proposed foreign investment by M/s. Punj Lloyd Ltd.
+     - Amount: NA
+   - Proposed foreign investment by M/s. Quest Global Mfg. (P) Ltd.
+     - Amount: Rs. 4

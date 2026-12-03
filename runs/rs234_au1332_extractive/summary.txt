@@ -1,0 +1,16 @@
+- The table has 6 numbered foreign-investment entries. [Rows 1-6]
+- Amounts shown in the table:
+  - Row 1: Rs. 37.82 Crore [Row 1]
+  - Row 2: NA [Row 2]
+  - Row 3: NA [Row 3]
+  - Row 4: Rs. 40 Crore [Row 4]
+  - Row 5: Rs. 6 Crore [Row 5]
+  - Row 6: Rs. 12.28 Crore [Row 6]
+  - Reported total: Rs. 96.1 Crore [Total row]
+- Proposed foreign-investment entries, copied from their table cells:
+  - Row 1: M/s. Hats Off Helicopters Training (P) Ltd. Dated 21.8.2014 | M/s. CAE Inc., Canada | Post Facto Approval for the issue of 5,84,205 equity shares of Rs.10/- each to CAE Inc., Canada | Rs. 37.82 Crore [Row 1]
+  - Row 2: M/s. Ideaforge Technology (P) Ltd., dated 30.9.2014 | NRI Investment | 17.04% | NA [Row 2]
+  - Row 3: M/s. Punj Lloyd Ltd. (PLL), dated 30.9.2014 | FII and NRI Investment | Foreign Shareholder NRI IPO Allottees Repatriable Investment 22.79%+NRI 2.52%+FII 7.68%-Addition of activities | NA [Row 3]
+  - Row 4: M/s. Quest Global Mfg. (P) Ltd., dated 27.10.2014 | Aequs Mfg. Investment (P) Ltd., Mauritius | FDI 49% from existing 17.29% | Rs. 40 Crore [Row 4]
+  - Row 5: M/s Fokker Elmo Sasmos Interconnection Systems Ltd., dated 10.12.2014 | Fokker Elmo BV Netherlands | FDI 49% | Rs. 6 Crore [Row 5]
+  - Row 6: M/s Star Wire (I) Ltd., dated 13.1.2015 | M/s Aubert and Duval France | FDI 5% | Rs. 12.28 Crore [Row 6]
