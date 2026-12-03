@@ -1,0 +1,31 @@
+{
+  "base_model": {
+    "local_path": "models/Qwen2.5-0.5B-Instruct-7ae5576",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "parameter_count": 490000000,
+    "license": "Apache-2.0 (model card: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/LICENSE)"
+  },
+  "source_registry_reviewed": false,
+  "device": "cpu",
+  "quantization": "lora",
+  "compute_dtype": "float32",
+  "train_file": "data/processed/sft_train.jsonl",
+  "validation_file": "data/processed/sft_validation.jsonl",
+  "source_registry_file": "data/source_registry.csv",
+  "output_dir": "runs/defence_adapter",
+  "max_seq_length": 512,
+  "num_train_epochs": 2,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "learning_rate": 0.0002,
+  "logging_steps": 10,
+  "gradient_checkpointing": true,
+  "seed": 42,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": "all-linear"
+  }
+}

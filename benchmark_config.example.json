@@ -1,0 +1,18 @@
+{
+  "base_model": {
+    "local_path": "models/Qwen2.5-0.5B-Instruct-7ae5576",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "parameter_count": 490000000,
+    "license": "Apache-2.0 (model card: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/LICENSE)"
+  },
+  "source_registry_reviewed": false,
+  "device": "cpu",
+  "adapter_path": null,
+  "source_registry_file": "data/source_registry.csv",
+  "evaluation_split": "development",
+  "precisions": ["fp32", "int8_dynamic"],
+  "num_threads": 4,
+  "max_input_tokens": 512,
+  "max_new_tokens": 128
+}

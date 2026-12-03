@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "scope": "Indian defence acquisition terminology; public sources only",
+  "entries": [
+    {
+      "term": "AoN",
+      "type": "acronym",
+      "forms": ["AoN"],
+      "candidates": [
+        {
+          "expansion": "Acceptance of Necessity",
+          "context_any": ["acceptance of necessity", "acquisition", "procurement", "request for proposal", "RFP", "services qualitative", "SQR", "statement of case", "capital case", "defence acquisition"],
+          "avoid_any": ["network", "neural", "medical"],
+          "source": "DAP 2020, Chapter II, section ‘Acceptance of Necessity (AoN)’",
+          "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP%202020%20%2011%20Nov%2021_0.pdf"
+        }
+      ]
+    },
+    {
+      "term": "GSQR",
+      "type": "acronym",
+      "forms": ["GSQR", "GSQRs"],
+      "candidates": [
+        {
+          "expansion": "General Staff Qualitative Requirements",
+          "context_any": ["army", "equipment", "weapon", "defence", "military", "procurement", "user trial", "technical requirement", "quality assurance", "DGQA"],
+          "avoid_any": [],
+          "source": "Government of India, Lok Sabha Unstarred Question 255, 3 February 2021",
+          "source_url": "https://sansad.in/getFile/loksabhaquestions/annex/175/AU255.pdf?source=pqals"
+        }
+      ]
+    },
+    {
+      "term": "SQR",
+      "type": "acronym",
+      "forms": ["SQR", "SQRs"],
+      "candidates": [
+        {
+          "expansion": "Services Qualitative Requirements",
+          "context_any": ["services qualitative requirements", "acquisition", "procurement", "equipment", "capital", "RFP", "field evaluation", "essential parameters", "staff requirement", "defence acquisition"],
+          "avoid_any": [],
+          "source": "DAP 2020, Chapter II, section ‘Services Qualitative Requirements (SQRs)’",
+          "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP%202020%20%2011%20Nov%2021_0.pdf"
+        }
+      ]
+    },
+    {
+      "term": "QR",
+      "type": "acronym",
+      "forms": ["QR", "QRs"],
+      "candidates": [
+        {
+          "expansion": "Qualitative Requirements",
+          "context_any": ["acquisition", "procurement", "equipment", "weapon", "GSQR", "SQR", "RFP", "military", "defence"],
+          "avoid_any": ["code", "scanner", "scan", "barcode"],
+          "source": "Government of India, Standing Committee on Defence report, section 3.3; DAP 2020 Chapter II",
+          "source_url": "https://sansad.in/getFile/app/lsscommittee/Defence/18_Defence_22.pdf?source=app"
+        }
+      ]
+    },
+    {
+      "term": "ToT",
+      "type": "acronym",
+      "forms": ["ToT"],
+      "candidates": [
+        {
+          "expansion": "Transfer of Technology",
+          "context_any": ["technology", "transfer", "acquisition", "procurement", "Indian vendor", "OEM", "manufacture", "indigenous", "licence production", "RFP"],
+          "avoid_any": ["time on task", "theory of mind"],
+          "source": "DAP 2020, Chapter II, provisions on Transfer of Technology (ToT)",
+          "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP%202020%20%2011%20Nov%2021_0.pdf"
+        }
+      ]
+    },
+    {
+      "term": "L1",
+      "type": "procurement term",
+      "forms": ["L1"],
+      "candidates": [
+        {
+          "expansion": "Lowest acceptable offer / L1 vendor under the applicable procedure",
+          "context_any": ["vendor", "bid", "bidder", "commercial offer", "CNC", "procurement", "tender", "lowest acceptable offer", "L2", "comparative statement"],
+          "avoid_any": [],
+          "source": "DAP 2020, Chapter V, section 102, ‘Comparative Statement of Tenders (CST) and Declaration of L1 Vendor’",
+          "source_url": "https://www.ddpmod.gov.in/sites/default/files/DAP%202020%20%2011%20Nov%2021_0.pdf"
+        }
+      ]
+    }
+  ]
+}
