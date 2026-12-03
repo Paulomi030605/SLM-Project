@@ -22,3 +22,5 @@ vector_db/
 *.pt
 *.pth
 *.onnx
+
+models/

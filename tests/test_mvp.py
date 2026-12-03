@@ -20,6 +20,7 @@ from qa_engine import (
     retrieve_and_answer,
     _answer_terms_are_in_evidence,
     _attach_verified_citations,
+    _strict_extractive_fallback,
 )
 
 
@@ -197,6 +198,19 @@ class PipelineTests(unittest.TestCase):
         }
         self.assertTrue(_answer_terms_are_in_evidence("AoN is formal approval for acquisition.", [hit]))
         self.assertFalse(_answer_terms_are_in_evidence("AoN is Acquisition Object Name.", [hit]))
+
+    def test_how_many_question_uses_complete_extractive_evidence(self):
+        hit = {
+            "text": "Two suppliers returned the questionnaire by 24 February 2025.",
+            "metadata": {"document_name": "sample.pdf", "page": 3},
+        }
+        result = _strict_extractive_fallback(
+            "How many suppliers returned the questionnaire?",
+            [hit],
+        )
+        self.assertIsNotNone(result)
+        self.assertIn("Two suppliers returned", result[0])
+        self.assertIn("PDF page: 3", result[0])
 
 
 if __name__ == "__main__":

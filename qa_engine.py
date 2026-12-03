@@ -174,7 +174,7 @@ def _attach_verified_citations(answer: str, hits: list[dict]) -> str:
 
 
 _QUESTION_STOP_WORDS = {
-    "a", "an", "and", "are", "according", "about", "can", "does", "for",
+    "a", "an", "and", "are", "according", "about", "can", "does", "for", "many", "number",
     "from", "give", "how", "i", "in", "is", "it", "me", "of", "on", "or",
     "please", "tell", "that", "the", "this", "to", "was", "what", "when",
     "where", "which", "who", "why", "with", "would", "explain", "mean",
