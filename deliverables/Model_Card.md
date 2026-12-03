@@ -60,8 +60,9 @@ The local source PDF and model weights are not sent to a hosted API by the confi
 
 ## Evaluation
 
-- The current unit suite has 9 tests and all passed in the prepared local environment.
+- The current unit suite has 11 tests and all passed in the prepared local environment.
 - A local smoke test indexed 1,562 chunks from a 691-page reference PDF; one acronym query produced a page citation and one unrelated query abstained.
+- The four-page synthetic demo was indexed end to end; two answerable questions returned the expected page citations and a missing-winner question abstained.
 - The 100 synthetic evaluation cases have not yet been run through the full app.
 - No representative task accuracy, hallucination rate, robustness score, or latency benchmark is claimed.
 

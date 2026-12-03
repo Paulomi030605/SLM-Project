@@ -155,10 +155,11 @@ The sample does not name a winner, so the fourth question should produce the not
 
 ## Submission deliverables
 
+- [Complete submission package ZIP](deliverables/Submission_Package.zip).
 - [Project report PDF and source](deliverables/Project_Report.pdf) and [Markdown source](deliverables/Project_Report.md).
 - [Model card PDF and source](deliverables/Model_Card.pdf) and [Markdown source](deliverables/Model_Card.md).
 - [100-item synthetic test set (JSONL)](deliverables/100_item_test_set.jsonl), [CSV](deliverables/100_item_test_set.csv), and [protocol](deliverables/100_item_test_set_README.md).
-- [Demo recording script](deliverables/Demo_Recording_Script.md).
+- [Synthetic demo PDF](samples/Synthetic_Procurement_Demo.pdf) and [demo recording script](deliverables/Demo_Recording_Script.md).
 
 The test set has not yet been scored. No project-trained model or screen recording is included; the demo uses the existing, unmodified local Qwen model.
 

@@ -212,6 +212,37 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("Two suppliers returned", result[0])
         self.assertIn("PDF page: 3", result[0])
 
+    def test_extractive_fallback_cites_the_page_that_contains_its_sentence(self):
+        from unittest.mock import patch
+
+        class OrderedHitsStore:
+            def search(self, query_embedding, top_k=4):
+                return [
+                    {
+                        "text": "The sample file introduces the fictional process.",
+                        "metadata": {"document_name": "sample.pdf", "page": 1},
+                        "similarity": 0.95,
+                    },
+                    {
+                        "text": "Two suppliers returned the questionnaire by 24 February 2025.",
+                        "metadata": {"document_name": "sample.pdf", "page": 3},
+                        "similarity": 0.90,
+                    },
+                ]
+
+        with patch(
+            "qa_engine.generate_grounded_answer",
+            return_value=("The policy says 99 suppliers.", "Test model"),
+        ):
+            result = retrieve_and_answer(
+                "How many suppliers returned the questionnaire?",
+                OrderedHitsStore(),
+                ConstantEmbedder(),
+            )
+        self.assertIn("Two suppliers returned", result["answer"])
+        self.assertIn("PDF page: 3", result["answer"])
+        self.assertNotIn("PDF page: 1", result["answer"])
+
 
 if __name__ == "__main__":
     unittest.main()

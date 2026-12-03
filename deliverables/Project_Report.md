@@ -71,9 +71,9 @@ The included synthetic demo PDF can be used for a shareable demonstration withou
 
 ## Testing and observed results
 
-The current automated suite contains 9 tests. All 9 passed on the prepared Windows/Python 3.14 environment. Coverage includes PDF extraction and page numbering, chunk metadata, local embedding generation, Chroma insertion/retrieval, citations, acronym grounding, unsupported-term rejection, and abstention on weak retrieval. `pip check` reported no broken requirements, and all 15 Python source/test files compiled.
+The current automated suite contains 11 tests. All 11 passed on the prepared Windows/Python 3.14 environment. Coverage includes PDF extraction and page numbering, chunk metadata, local embedding generation, Chroma insertion/retrieval, citations, acronym grounding, unsupported-term rejection, how-many fact extraction, and abstention on weak retrieval. `pip check` reported no broken requirements, and all 16 Python files compiled.
 
-A separate local smoke test extracted a 691-page reference PDF, generated 1,562 chunks, indexed them, returned an acronym definition with a page citation, and abstained on an unrelated question. This was a smoke check, not a benchmark; the source PDF is not included in this package.
+A separate local smoke test extracted a 691-page reference PDF, generated 1,562 chunks, indexed them, returned an acronym definition with a page citation, and abstained on an unrelated question. The included four-page synthetic sample was also indexed end to end: the AoN and supplier-count questions returned the expected citations, and the missing-winner question abstained. These are smoke checks, not a benchmark; the real reference PDF is not included in this package.
 
 The included 100-item test set is synthetic and has not yet been scored against the application. No accuracy, hallucination-rate, or latency score is claimed from that set.
 

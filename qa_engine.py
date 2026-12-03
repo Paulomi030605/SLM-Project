@@ -362,6 +362,7 @@ def retrieve_and_answer(
         }
 
     answer, backend = generate_grounded_answer(question, hits)
+    used_extractive_fallback = False
     if (
         not answer
         or ABSTENTION.casefold() in answer.casefold()
@@ -371,9 +372,10 @@ def retrieve_and_answer(
         fallback = _strict_extractive_fallback(question, hits)
         if fallback is not None:
             answer, backend = fallback
+            used_extractive_fallback = True
         else:
             answer = ABSTENTION
-    if answer != ABSTENTION:
+    if answer != ABSTENTION and not used_extractive_fallback:
         answer = _attach_verified_citations(answer, hits)
     return {
         "answer": answer,
